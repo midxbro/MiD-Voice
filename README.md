@@ -1,0 +1,2 @@
+# MiD-Voice
+Mid Voice is a Windows microphone enhancement app featuring real-time noise reduction, customizable voice styles, EQ, pitch, formant and studio effects. Use your enhanced voice in Discord, OBS, games and calls. Available in Portable and Setup Installer versions.
